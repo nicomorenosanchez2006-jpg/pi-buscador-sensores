@@ -1,0 +1,21 @@
+{
+  "name": "pi-buscador-sensores",
+  "version": "0.1.0",
+  "description": "Skill de Pi para buscar artículos y recursos sobre sensores electrónicos.",
+  "keywords": [
+    "pi-package",
+    "pi-skill",
+    "sensores",
+    "electrónica",
+    "arduino",
+    "iot",
+    "educación"
+  ],
+  "author": "AlumnoCurso25-26",
+  "license": "MIT",
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  }
+}
