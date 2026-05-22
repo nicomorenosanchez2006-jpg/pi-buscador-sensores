@@ -1,23 +1,21 @@
-# pi-buscador-sensores
+# conexiones-bluetooth
 
-Este repositorio contiene un skill para Pi llamado `buscador-sensores`.
+Este repositorio contiene un skill para Pi llamado `conexiones-bluetooth`.
 
-El skill sirve para buscar artículos, proyectos y recursos sobre sensores electrónicos.
+El skill sirve para buscar artículos, proyectos y recursos sobre conexiones Bluetooth.
 
 ## Instalación
 
 ```bash
-pi install git:github.com/nicomorenosanchez2006-jpg/pi-buscador-sensores
+pi install git:github.com/nicomorenosanchez2006-jpg/conexiones-bluetooth
 ```
-
-Cambia `USUARIO` por tu usuario de GitHub.
 
 ## Uso
 
 Dentro de Pi:
 
 ```text
-/skill:buscador-sensores busca artículos sobre sensores electrónicos para una práctica de clase
+/skill:conexiones-bluetooth busca artículos sobre conexiones Bluetooth para una práctica de clase
 ```
 
 ## Recomendado

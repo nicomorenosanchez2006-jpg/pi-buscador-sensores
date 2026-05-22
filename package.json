@@ -1,13 +1,13 @@
 {
-  "name": "pi-buscador-sensores",
+  "name": "conexiones-bluetooth",
   "version": "0.1.0",
-  "description": "Skill de Pi para buscar artículos y recursos sobre sensores electrónicos.",
+  "description": "Skill de Pi para buscar artículos y recursos sobre conexiones Bluetooth.",
   "keywords": [
     "pi-package",
     "pi-skill",
-    "sensores",
-    "electrónica",
-    "arduino",
+    "bluetooth",
+    "conexiones",
+    "inalámbrico",
     "iot",
     "educación"
   ],
